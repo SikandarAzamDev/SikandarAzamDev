@@ -1,16 +1,122 @@
-## Hi there 👋
+# Hi, I'm Sikandar Azam 👋
 
-<!--
-**SikandarAzamDev/SikandarAzamDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Developer |Web Application, Desktop & Mobile Application Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a software developer interested in building practical, user-friendly and efficient software solutions for business management, transportation, inventory control and automation.
+
+I enjoy developing applications that solve real-world business problems through modern technologies and organized system architecture.
+
+## 🚀 About Me
+
+- 💻 Software Developer
+- 🖥️ Desktop Application Development using C# and WPF
+- 📱 Android Application Development
+- 🌐 ASP.NET Core MVC Development
+- 🗄️ Database Design and Management
+- ⚙️ Interested in Business Automation and Management Systems
+- 📚 Continuously learning and improving my development skills.
+
+---
+
+## 🛠️ Technical Skills
+
+**Programming & Frameworks**
+- C#
+- .NET
+- ASP.NET Core MVC
+- WPF (Windows Presentation Foundation)
+- Entity Framework Core
+
+**Database Technologies**
+- Microsoft SQL Server
+- SQLite
+- MySQL
+- PostgreSQL
+
+**Web Technologies**
+- HTML5
+- CSS3
+- Bootstrap
+- JavaScript
+
+**Development Tools**
+- Visual Studio
+- SQL Server Management Studio (SSMS)
+- Git & GitHub
+
+## 🌟 Featured Projects
+
+### 1. Port Vehicle & Bilty Management System (PVBMS)
+A Windows desktop-based management solution for vehicle registration, vehicle identification, cargo transportation and bilty management.
+
+**Key Features:**
+- Vehicle Registration & Management
+- QR-Based Vehicle Identification
+- Bilty Generation & Printing
+- Vehicle Card Blocking & Unblocking
+- Offline Data Management
+- 
+[View Project Repository](https://github.com/SikandarAzamDev/Port-Vehicle-Bilty-Management-System-PVBMS-)
+
+### 2. ARSHAD & CO. – Bilty Management System
+A WPF desktop application designed for trailer service operations and transportation record management.
+
+**Key Features:**
+- Daily Bilty Entry
+- Automatic Bilty Number Generation
+- Vehicle & Driver Records
+- Bilty Register
+- Search & Date Filters
+- Printing & Record Management
+
+[View Project Repository](https://github.com/SikandarAzamDev/Trailer-Service-Bilty-Entry-Transport-Record-Management)
+
+---
+
+### 3. ZAMINDARA OIL SHOP
+An Android-based oil shop management application for automotive lubricants, inventory and sales operations.
+
+**Key Features:**
+- Product & Inventory Management
+- Sales & Billing
+- Automatic Invoice Generation
+- Stock Summary
+- Dedicated Owner Dashboard
+- Owner Password & Device Security
+- Sales History & PDF Reports
+- Business Data Backup & Recovery
+
+[View Project Repository](https://github.com/SikandarAzamDev/OilShop)
+
+---
+
+### 4. Transportation Management System
+A software project focused on transportation-related management and operational recordkeeping.
+
+[View Project Repository](https://github.com/SikandarAzamDev/TRANSPORTATION-MANAGEMENT-SYSTEM)
+
+---
+
+## 🎯 My Development Focus
+
+- Business Management Software
+- Desktop Application Development
+- Android Applications
+- Transportation & Logistics Systems
+- Inventory & Billing Solutions
+- Database-Driven Applications
+- Offline-First Software Solutions
+
+---
+
+## 🤝 Let's Connect
+
+I am open to learning opportunities, software development collaborations and freelance projects.
+
+**GitHub:** [SikandarAzamDev](https://github.com/SikandarAzamDev)
+
+---
+
+*Building practical software solutions for real-world business needs.*
