@@ -57,7 +57,7 @@ A Windows desktop-based management solution for vehicle registration, vehicle id
 - Bilty Generation & Printing
 - Vehicle Card Blocking & Unblocking
 - Offline Data Management
-- 
+
 [View Project Repository](https://github.com/SikandarAzamDev/Port-Vehicle-Bilty-Management-System-PVBMS-)
 
 ### 2. ARSHAD & CO. – Bilty Management System
@@ -72,8 +72,6 @@ A WPF desktop application designed for trailer service operations and transporta
 - Printing & Record Management
 
 [View Project Repository](https://github.com/SikandarAzamDev/Trailer-Service-Bilty-Entry-Transport-Record-Management)
-
----
 
 ### 3. ZAMINDARA OIL SHOP
 An Android-based oil shop management application for automotive lubricants, inventory and sales operations.
@@ -90,14 +88,10 @@ An Android-based oil shop management application for automotive lubricants, inve
 
 [View Project Repository](https://github.com/SikandarAzamDev/OilShop)
 
----
-
 ### 4. Transportation Management System
 A software project focused on transportation-related management and operational recordkeeping.
 
 [View Project Repository](https://github.com/SikandarAzamDev/TRANSPORTATION-MANAGEMENT-SYSTEM)
-
----
 
 ## 🎯 My Development Focus
 
@@ -109,14 +103,37 @@ A software project focused on transportation-related management and operational 
 - Database-Driven Applications
 - Offline-First Software Solutions
 
----
-
 ## 🤝 Let's Connect
-
 I am open to learning opportunities, software development collaborations and freelance projects.
 
 **GitHub:** [SikandarAzamDev](https://github.com/SikandarAzamDev)
 
----
-
 *Building practical software solutions for real-world business needs.*
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SikandarAzamDev&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SikandarAzamDev&layout=compact&theme=tokyonight&hide_border=true)
+
+## 💡 My Development Philosophy
+
+- Building solutions that solve real-world problems.
+- Keeping software simple, practical and user-friendly.
+- Developing reliable database-driven applications.
+- Focusing on data security and offline functionality.
+- Improving software quality through continuous learning.
+
+## 🎯 Future Goals
+
+- Expand my expertise in modern .NET technologies.
+- Develop advanced business management solutions.
+- Build scalable desktop and mobile applications.
+- Explore new technologies and software architectures.
+- Contribute to meaningful software development projects.
+
+<p align="center">
+  <b>Thank you for visiting my GitHub profile!</b>
+  <br>
+  <i>Turning ideas into practical software solutions.</i>
+</p>
